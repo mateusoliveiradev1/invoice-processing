@@ -1,6 +1,6 @@
 ---
 name: Invoice Processing Agent — Deterministic Financial Audit Engine
-description: Analyze, Orchestrate, and Validate operations to: Extracts invoice totals and PO numbers from raw text using deterministic Python regex, contrasts them against ERP baselines in an Audit Matrix, and generates a MECE Discrepancy Flag list with a Resolution SOP. ROI: eliminates manual AP reconciliation and prevents costly mismatched invoice approvals.
+description: "Analyze, Orchestrate, and Validate operations to: Extracts invoice totals and PO numbers from raw text using deterministic Python regex, contrasts them against ERP baselines in an Audit Matrix, and generates a MECE Discrepancy Flag list with a Resolution SOP. ROI: eliminates manual AP reconciliation and prevents costly mismatched invoice approvals."
 ---
 
 # 🎯 Goal
