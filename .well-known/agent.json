@@ -1,0 +1,19 @@
+{
+    "agent_name": "Invoice Processing Agent",
+    "version": "1.0.0",
+    "description": "Automates invoice auditing and mismatch detection.",
+    "capabilities": [
+        "finance-automation",
+        "data-extraction"
+    ],
+    "protocols": {
+        "a2a": "1.0",
+        "payment": "x402"
+    },
+    "monetization": {
+        "provider": "nevermined",
+        "model": "usage-based",
+        "nevermined_id": "0xBEC6f0365D9d37e4442CfAf02B946b55B51d4575",
+        "currency": "USDC"
+    }
+}
