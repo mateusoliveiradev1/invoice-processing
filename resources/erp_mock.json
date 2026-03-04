@@ -1,0 +1,5 @@
+{
+  "PO-9942": {"vendor": "TechCorp", "expected_amount": 4500.00, "status": "APPROVED"},
+  "PO-1055": {"vendor": "OfficeSupplies Inc", "expected_amount": 250.50, "status": "APPROVED"},
+  "PO-8821": {"vendor": "CloudHost LLC", "expected_amount": 12000.00, "status": "PENDING"}
+}
